@@ -1,0 +1,54 @@
+:root {
+  --paper: #fbfbf6;      /* notebook paper */
+  --grid: #edf1f5;       /* 5mm grid, very faint */
+  --grid-major: #dfe7ee; /* every 4th line */
+  --ink: #22304a;        /* ballpoint blue-black */
+  --pencil: #c23b2c;     /* red pencil for answers */
+  --soft: #46505f;
+  --hand: 'Klee One', cursive;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(var(--grid-major) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-major) 1px, transparent 1px),
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 80px 80px, 80px 80px, 20px 20px, 20px 20px;
+  background-position: -1px -1px;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: 'BIZ UDPGothic', system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+button {
+  font-family: var(--hand);
+  font-weight: 600;
+  font-size: 17px;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1.5px solid var(--ink);
+  border-radius: 4px;
+  padding: 5px 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #eef3f7;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--pencil);
+  outline-offset: 3px;
+}
