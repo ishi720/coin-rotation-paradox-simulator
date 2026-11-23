@@ -72,6 +72,19 @@ export function drawFrame(ctx, images, layout, distance) {
   coin(ctx, images.gold, tx(p[0]), ty(p[1]), rr, rotationAngle(distance), GOLD);
 }
 
+/**
+ * The gold coin on its own, as a PNG data URL (used for the favicon).
+ * @param {HTMLImageElement} img the gold bird picture
+ * @param {number} size width and height in pixels
+ */
+export function coinIcon(img, size = 64) {
+  const canvas = document.createElement('canvas');
+  canvas.width = canvas.height = size;
+  // leave a little room for the shadow below the coin
+  coin(canvas.getContext('2d'), img, size / 2, size / 2, size * 0.45, 0, GOLD);
+  return canvas.toDataURL('image/png');
+}
+
 function coin(ctx, img, cx, cy, rr, rotation, look) {
   ctx.save();
   ctx.shadowColor = look.shadow;
