@@ -10,7 +10,8 @@
 
   let count = $state(1);
   let speed = $state(1);
-  let playing = $state(true);
+  // stopped when the page opens; starts on 再生
+  let playing = $state(false);
   let distance = $state(0);
 
   let layout = $derived(buildLayout(count));
