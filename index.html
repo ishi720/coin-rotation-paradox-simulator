@@ -3,15 +3,47 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>コイン回転のパラドックス シミュレーター</title>
-    <meta name="description" content="コインを増やしたら、何回転する？" />
+    <title>コイン回転のパラドックス シミュレーター｜コインを転がすと何回転する？</title>
+    <meta
+      name="description"
+      content="同じ大きさのコインのまわりを、すべらずに1周すると何回転する？ 内側のコインを1〜12枚に増やしながら、回転数とくぼみの関係（回転数＝2＋くぼみの数÷3）をアニメーションで確かめられるシミュレーターです。"
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="%SITE_URL%/" />
+    <link rel="sitemap" type="application/xml" href="./sitemap.xml" />
+    <meta name="theme-color" content="#fbfbf6" />
     <!-- share card (Twitter/X, etc.); public/og.png is made by `npm run og` -->
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:site_name" content="コイン回転のパラドックス シミュレーター" />
     <meta property="og:title" content="コイン回転のパラドックス シミュレーター" />
     <meta property="og:description" content="コインを増やしたら、何回転する？" />
-    <meta property="og:url" content="https://ishi720.github.io/coin-rotation-paradox-simulator/" />
-    <meta property="og:image" content="https://ishi720.github.io/coin-rotation-paradox-simulator/og.png" />
+    <meta property="og:url" content="%SITE_URL%/" />
+    <meta property="og:image" content="%SITE_URL%/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="内側のコインのまわりを金色のコインが転がる様子" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="コイン回転のパラドックス シミュレーター" />
+    <meta name="twitter:description" content="コインを増やしたら、何回転する？" />
+    <meta name="twitter:image" content="%SITE_URL%/og.png" />
+    <!-- structured data for search engines -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "コイン回転のパラドックス シミュレーター",
+        "url": "%SITE_URL%/",
+        "description": "同じ大きさのコインのまわりを、すべらずに1周すると何回転するかをアニメーションで確かめられるシミュレーター。内側のコインは1〜12枚まで増やせます。",
+        "image": "%SITE_URL%/og.png",
+        "inLanguage": "ja",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+        "author": { "@type": "Person", "name": "ishi720", "url": "https://github.com/ishi720" }
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -21,6 +53,13 @@
   </head>
   <body>
     <div id="app"></div>
+    <noscript>
+      <h1>コイン回転のパラドックス シミュレーター</h1>
+      <p>
+        内側のコインのまわりを、同じ大きさのコインがすべらずに1周すると何回転するかを見せるページです。
+        回転数 ＝ 2 ＋ くぼみの数 ÷ 3。動かすには JavaScript を有効にしてください。
+      </p>
+    </noscript>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
