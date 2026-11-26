@@ -28,6 +28,9 @@ jobs:
       - run: npm ci
 
       - run: npm run build
+        env:
+          # Settings > Secrets and variables > Actions > Variables
+          SITE_URL: ${{ vars.SITE_URL }}
 
       - uses: actions/configure-pages@v5
 

@@ -37,7 +37,7 @@ export default defineConfig(({ mode }) => {
   // '' = read every variable, not only VITE_*; real env vars win over .env
   const env = loadEnv(mode, process.cwd(), '');
   const siteUrl = (env.SITE_URL || '').replace(/\/+$/, '');
-  if (!siteUrl) throw new Error('SITE_URL is not set (see .env)');
+  if (!siteUrl) throw new Error('SITE_URL is not set (GitHub: repository variable; local: .env)');
 
   return {
     plugins: [svelte(), site(siteUrl)],
